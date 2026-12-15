@@ -46,7 +46,7 @@ I am bringing ML into the problems I know best, always benchmarked against stron
 | Project | Highlights | Status |
 |---|---|---|
 | [**France electricity load — GAM vs ML**](https://github.com/filahihajar/france-electricity-load-ml) | My thesis GAM rebuilt on **public data** (RTE éCO2mix + ERA5, 2012–2026) and compared with **LightGBM, Random Forest and neural networks** using an honest temporal validation. **MAPE ≈ 1.6 %**. **SHAP** recovers the ~15 °C heating threshold. Calendar breaks are detected automatically. | ✅ |
-| **Weather regimes & energy** | 48 winters of ERA5 Z500 → EOF + k-means regimes → impact on demand and on compound **cold & low-wind** events | 🚧 |
+| [**Weather regimes & the French power system**](https://github.com/filahihajar/weather-regimes-energy) | ERA5 Z500 regimes (48 winters, EOF + k-means) linked to demand, wind and **cold & calm days**. On winters never seen, a **CNN reading the full Z500 map** explains **52 %** of residual-load variations, against 22 % for the regime label and 41 % for a linear model. [Illustrated explanation (PDF)](https://github.com/filahihajar/weather-regimes-energy/blob/main/docs/weather_regimes_energy_explained.pdf) | ✅ |
 | **Deep-learning downscaling vs CDF-t** | CNN / U-Net downscaling compared with the operational bias-correction methods I build at Météo-France | 🗓️ |
 
 ### 📄 Publications
