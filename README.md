@@ -17,7 +17,7 @@ I turn raw climate simulations into **reliable, high-resolution climate data**, 
 - **Technical lead on climate data for the LIFE Pyrenees project**, a cross-border European project with **40+ international partners**.
   - High-resolution projections for the Pyrenees.
   - Climate indicators built to each partner's needs.
-  - **Snow-model** runs.
+  - Snowpack simulations with **SURFEX-Crocus** (in preparation).
 - **SOCLE**: contributor to the new national high-resolution climate projections for France, based on CMIP6 and EURO-CORDEX.
 - **DRIAS-Eau**: produced the **hydrological climate-change indicators** published on the national platform (river flows, soil wetness index SWI, snow water equivalent…) for water, agriculture and energy stakeholders.
 
